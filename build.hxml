@@ -1,0 +1,10 @@
+# Shared build. A target is appended by the caller:
+#   haxe build.hxml --run space.Gate --all
+#   haxe build.hxml --main space.Gate --js  bin/space.js
+#   haxe build.hxml --main space.Gate --cpp bin/cpp
+#
+# The init macro embeds space/corpus/*.json and space/tests/*.json as resources,
+# so every target reads the same documents and dropping a traced reference into
+# space/corpus/ needs no code change.
+--class-path .
+--macro space.Corpus.embed()

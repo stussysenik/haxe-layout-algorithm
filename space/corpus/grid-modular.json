@@ -1,0 +1,15 @@
+{"boxes":[
+{"h":1400,"id":"body-a","ink":320,"role":"RBody","w":615,"x":180,"y":1300},
+{"h":1400,"id":"body-b","ink":320,"role":"RBody","w":615,"x":856,"y":1300},
+{"h":900,"id":"body-c","ink":320,"role":"RBody","w":615,"x":180,"y":2800},
+{"h":900,"id":"body-d","ink":320,"role":"RBody","w":615,"x":855,"y":2800},
+{"h":1230,"id":"body-e","ink":310,"role":"RBody","w":615,"x":1530,"y":2470},
+{"h":1230,"id":"body-f","ink":310,"role":"RBody","w":615,"x":2205,"y":2470},
+{"h":60,"id":"caption","ink":260,"role":"RCaption","w":1290,"x":1530,"y":2380},
+{"h":60,"id":"folio","ink":300,"role":"RFolio","w":75,"x":2745,"y":3900},
+{"h":1290,"id":"image","ink":780,"role":"RImage","w":1290,"x":1530,"y":1040},
+{"h":165,"id":"mark","ink":600,"role":"RMark","w":165,"x":180,"y":180},
+{"h":6,"id":"rule","ink":1000,"role":"RRule","w":2640,"x":180,"y":980},
+{"h":180,"id":"sub","ink":340,"role":"RSub","w":1290,"x":180,"y":1040},
+{"h":380,"id":"title","ink":380,"role":"RTitle","w":2640,"x":180,"y":520}
+],"frame":{"h":4200,"w":3000},"id":"grid-modular"}

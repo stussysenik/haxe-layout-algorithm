@@ -1,0 +1,11 @@
+{"boxes":[
+{"h":100,"id":"caption","ink":260,"role":"RCaption","w":560,"x":1040,"y":1960},
+{"h":60,"id":"folio","ink":300,"role":"RFolio","w":80,"x":3040,"y":2280},
+{"h":120,"id":"mark","ink":600,"role":"RMark","w":120,"x":2900,"y":200},
+{"h":280,"id":"p1","ink":800,"role":"RImage","w":560,"x":200,"y":560},
+{"h":280,"id":"p2","ink":800,"role":"RImage","w":560,"x":398,"y":890},
+{"h":280,"id":"p3","ink":800,"role":"RImage","w":560,"x":632,"y":1280},
+{"h":280,"id":"p4","ink":800,"role":"RImage","w":560,"x":812,"y":1580},
+{"h":6,"id":"rule","ink":1000,"role":"RRule","w":1200,"x":200,"y":460},
+{"h":200,"id":"title","ink":380,"role":"RTitle","w":1200,"x":200,"y":200}
+],"frame":{"h":2400,"w":3200},"id":"axis-oblique"}

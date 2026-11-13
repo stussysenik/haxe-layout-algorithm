@@ -1,0 +1,26 @@
+{
+  "wave": 1,
+  "change": [
+    "space"
+  ],
+  "task": "STUDENT 2026-08-01. Wave 1 built and gated: space tasks 1-7 all [x], `sh verify.sh` green. Engine is 11 Haxe files under space/ plus 3 corpus documents and 1 refusal fixture. Numbers: L/L0 = 918/874/935 per mille over the three documents; recover 3/3 residual 0 families exact; 146 lines of derived systems byte-identical across --interp, --js and --cpp; falsified 6/6. FINDING: spec R4 as written does not run -- it priced no parameter, so `rhythm` explained everything and meant nothing; a derived parameter dictionary fixes it and is recorded as S10. FINDING: an edge reads more than its parent, so `Edge` gained `ctx` and minimality is now proven only where ctx is empty -- S11, and every corpus document currently prints `greedy`, not `proven`. CARRIED: the corpus is authored, not traced; the gate prints that on every run and Q2 stays open until real traces land.",
+  "gates": {
+    "space": "PASS 2026-08-01 — sh verify.sh: roundtrip 3/3, L<=L0 3/3, recover 3/3, parity interp=js=cpp, falsified 6/6"
+  },
+  "blocked": false,
+  "next": [
+    "DECIDE — promote or veto S5..S11 in DOCS/DECISIONS.md; S10 and S11 amend the spec Claude wrote and ran",
+    "DATA — trace real references into space/corpus/; a file drop, no code change. Closes Q2",
+    "wave 2 — ink map (stage 4) and slot ranking (stage 5); needs its own change under openspec/changes/"
+  ],
+  "parked": [
+    "DECIDE — Q1: name one concrete 'frontend wizard challenge'; nothing is built against either reading until then",
+    "REVIEW — DOCS/SPACE.mdx reads as the one document, or it is respecced"
+  ],
+  "carry": [
+    "Parent demo date is 2026-08-05 (VALORIC D100). Wave 1's gate is the only thing in this repo that could serve it, and it now runs in one command.",
+    "The corpus is authored, not traced. Every derivation number above stands beside that unclaimed."
+  ],
+  "notes": "Corpus is data under space/corpus/, embedded at compile time by --macro space.Corpus.embed(), so adding a document is never a code change. No chrome exists in waves 1-2; a visual gate here is the parent's instrument and is never self-certified. Claude never commits or stages -- the user reviews.",
+  "updated": "2026-08-01"
+}

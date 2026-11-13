@@ -1,0 +1,12 @@
+{"boxes":[
+{"h":960,"id":"aside","ink":780,"role":"RImage","w":960,"x":3520,"y":400},
+{"h":1120,"id":"body","ink":320,"role":"RBody","w":2720,"x":480,"y":1200},
+{"h":160,"id":"caption","ink":260,"role":"RCaption","w":960,"x":3520,"y":1440},
+{"h":200,"id":"field","ink":120,"role":"RField","w":1800,"x":480,"y":2440},
+{"h":80,"id":"folio","ink":300,"role":"RFolio","w":80,"x":4400,"y":2960},
+{"h":200,"id":"mark","ink":600,"role":"RMark","w":240,"x":320,"y":120},
+{"h":2400,"id":"panel","ink":40,"role":"RHold","w":3040,"x":320,"y":400},
+{"h":8,"id":"rule","ink":1000,"role":"RRule","w":2720,"x":480,"y":2360},
+{"h":180,"id":"sub","ink":340,"role":"RSub","w":2720,"x":480,"y":920},
+{"h":280,"id":"title","ink":380,"role":"RTitle","w":2720,"x":480,"y":560}
+],"frame":{"h":3200,"w":4800},"id":"nest-asymmetric"}

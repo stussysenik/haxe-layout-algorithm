@@ -1,0 +1,44 @@
+schema: spec-driven
+
+context: |
+  Space — the layout algorithm. A template is not a file; it is the relation graph a good
+  design already satisfies, recovered by measurement. Five stages: trace → graph → derive →
+  ink → rank.
+
+  SOURCE OF TRUTH: read DOCS/SPACE.mdx before authoring any artifact. DOCS/DECISIONS.md
+  tracks local decision status (S*); only the user promotes to agreed.
+
+  PARENT: /Users/senik/Desktop/valoric. Its CLAUDE.md is this repo's law, its
+  DOCS/VALORIC.mdx is the parent record, and its DOCS/FACTORY.md is the operating manual.
+  Facts stated there are never restated here. This repo owns parent decision D77 and makes
+  the parent's MUST.md B&W outline test executable.
+
+  Tech stack:
+  - **Haxe for everything** — parent D1, agreed 2026-07-26. Lua, Python and Node are refused
+    by name in the parent's CLAUDE.md. `sh` orchestrates, Haxe computes.
+  - Headless kernel: zero DOM, zero renderer knowledge. A renderer is a walk over the graph.
+  - Integer arithmetic in per-mille. Haxe `Int` wraps on cpp and promotes to double on js
+    (parent D76), so any product or ratio is computed in `Float` and clamped back to a
+    per-mille `Int` before it enters a record.
+
+  Roles:
+  - Teacher sessions author specs/proposals only — zero implementation code.
+  - Student sessions implement exactly one approved change.
+  - A spec must be self-contained: implementable by a model that never saw the originating
+    conversation. Ambiguity in a spec is a bug in the spec.
+
+rules:
+  proposal:
+    - Include a "Non-goals" section
+    - One subsystem per change — decompose rather than bundle
+    - State which decisions (DOCS/DECISIONS.md, and parent D* where they bind) the change
+      depends on; a change may not proceed to spec while a dependency is contested
+  specs:
+    - Define public interfaces as closed algebraic types (enums over sentinels, Option over
+      null, exhaustive matching) in Haxe, so illegal implementations are unrepresentable
+    - Every requirement testable and every gate assertion a number — a residual, a bit-count
+      or a rank. A gate that passes because a string exists is the defect (parent Face Law)
+    - Corpus documents are data, never code; adding a reference is never a code change
+  tasks:
+    - Small, independently verifiable steps sized to one burst
+    - Never commit or stage — the user reviews and commits manually
